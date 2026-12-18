@@ -12,3 +12,6 @@ __pycache__/
 # 데이터 (용량 크면 제외, 올리고 싶으면 삭제)
 # data/*.db
 # data/*.csv
+
+*.ipynb linguist-detectable=true
+*.ipynb linguist-language=Python
