@@ -246,6 +246,9 @@ leveraged-etf-backtest/
 │   ├── leverage_analysis.db     # SQLite DB
 │   └── strategy_rules.csv       # 신호 시스템 규칙
 ├── notebooks/                   # 01~05, 07 (위 파이프라인 참조)
+├── sql/
+│   ├── 01_data_check.sql          # 데이터 적재 확인 (쿼리 1·2)
+│   └── 02_cumulative_returns.sql  # 누적 수익률 계산 (쿼리 3)
 ├── outputs/
 │   └── *.png                    # 차트 8개
 └── README.md
